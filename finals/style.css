@@ -1,0 +1,800 @@
+.desktop-1,
+.desktop-1 * {
+  box-sizing: border-box;
+}
+.desktop-1 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-8 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.rectangle-1 {
+  width: 663px;
+  height: 217px;
+  position: absolute;
+  left: 388px;
+  top: 74px;
+  box-shadow: 20px 20px 4px 0px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+}
+.get-started {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 537px;
+  top: 692px;
+  text-decoration: none;
+}
+
+.desktop-2,
+.desktop-2 * {
+  box-sizing: border-box;
+}
+.desktop-2 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.home {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 477px;
+  top: 96px;
+  text-decoration: none;
+}
+.products {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 635px;
+  top: 96px;
+  text-decoration: none;
+}
+.services {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 870px;
+  top: 96px;
+  text-decoration: none;
+}
+.contacts {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 1085px;
+  top: 96px;
+  text-decoration: none;
+}
+.cremation-services-your-family-can-trust {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  position: absolute;
+  left: 215px;
+  top: 381px;
+  width: 493px;
+  height: 247px;
+}
+.rectangle-7 {
+  background: #d9d9d9;
+  opacity: 0.2;
+  width: 1022px;
+  height: 91px;
+  position: absolute;
+  left: 413px;
+  top: 68px;
+}
+.desktop-7,
+.desktop-7 * {
+  box-sizing: border-box;
+}
+.desktop-7 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.contacts {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 1085px;
+  top: 96px;
+}
+.products {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 635px;
+  top: 96px;
+}
+.home {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 477px;
+  top: 96px;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+.rectangle {
+  width: 371px;
+  height: 224px;
+  position: absolute;
+  left: 267px;
+  top: 213px;
+  box-shadow: var(
+    --m3-elevation-light-2-box-shadow,
+    0px 2px 6px 2px rgba(0, 0, 0, 0.15),
+    0px 1px 2px 0px rgba(0, 0, 0, 0.3)
+  );
+  object-fit: cover;
+}
+.rectangle-7 {
+  background: #d9d9d9;
+  opacity: 0.2;
+  width: 1022px;
+  height: 91px;
+  position: absolute;
+  left: 413px;
+  top: 68px;
+}
+.rectangle-4 {
+  width: 371px;
+  height: 224px;
+  position: absolute;
+  left: 793px;
+  top: 194px;
+  object-fit: cover;
+}
+.rectangle2 {
+  width: 371px;
+  height: 224px;
+  position: absolute;
+  left: 267px;
+  top: 564px;
+  object-fit: cover;
+}
+.rectangle-6 {
+  width: 371px;
+  height: 224px;
+  position: absolute;
+  left: 793px;
+  top: 564px;
+  object-fit: cover;
+}
+._56-000 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 530px;
+  top: 234px;
+}
+.gray-casket-stanford-white-finish-with-white-interior {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 155px;
+  top: 769px;
+  width: 258px;
+  height: 71px;
+}
+.in-god-s-care-metal-casket-in-black-finish-with-light-blue-interior {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 689px;
+  top: 764px;
+  width: 276px;
+}
+._45-000 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 530px;
+  top: 583px;
+}
+._50-000 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 1085px;
+  top: 576px;
+}
+.mother-casket-brown-casket-with-lilac-tone-and-pink-interior {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 191px;
+  top: 390px;
+  width: 278px;
+}
+._60-000 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 1085px;
+  top: 234px;
+}
+.funeral-casket-knight-blue-silver-casket-with-white-interior {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 689px;
+  top: 397px;
+  width: 256px;
+}
+.services {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 870px;
+  top: 96px;
+}
+
+.desktop-8,
+.desktop-8 * {
+  box-sizing: border-box;
+}
+.desktop-8 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+._1-preparation-of-the-deceased-embalming-a-process-to-temporarily-preserve-the-body-often-including-cosmetic-restoration-dressing-and-casketing-preparing-the-deceased-for-viewing-and-burial-or-cremation-transportation-moving-the-deceased-from-the-place-of-death-to-the-funeral-home-and-then-to-the-cemetery-or-crematory-2-funeral-arrangements-visitation-wake-providing-a-space-for-family-and-friends-to-gather-view-the-deceased-and-offer-condolences-funeral-ceremony-coordinating-and-facilitating-the-funeral-service-which-can-be-traditional-cremation-based-or-a-celebration-of-life-memorial-service-a-service-without-the-physical-presence-of-the-deceased-often-held-at-the-funeral-home-church-or-another-facility-cremation-or-burial-arrangements-coordinating-the-process-of-cremation-or-burial-including-securing-necessary-permits-and-paperwork-caskets-and-urns-offering-a-selection-of-caskets-for-burial-and-urns-for-cremation {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  position: absolute;
+  left: 224px;
+  top: 218px;
+  width: 1043px;
+  height: 293px;
+}
+.home {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 477px;
+  top: 96px;
+}
+.services {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 870px;
+  top: 96px;
+}
+.contacts {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 1085px;
+  top: 96px;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+.products {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 635px;
+  top: 96px;
+}
+
+.desktop-22,
+.desktop-22 * {
+  box-sizing: border-box;
+}
+.desktop-22 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.home {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 477px;
+  top: 96px;
+}
+.products {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 635px;
+  top: 96px;
+}
+.services {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 870px;
+  top: 96px;
+}
+.contacts {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 1085px;
+  top: 96px;
+}
+._0935-132-3002 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  position: absolute;
+  left: 523px;
+  top: 439px;
+  width: 493px;
+  height: 73px;
+}
+.rectangle-7 {
+  background: #d9d9d9;
+  opacity: 0.2;
+  width: 1022px;
+  height: 91px;
+  position: absolute;
+  left: 413px;
+  top: 68px;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+
+.desktop-11,
+.desktop-11 * {
+  box-sizing: border-box;
+}
+.desktop-11 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+.image-1 {
+  width: 676px;
+  height: 450px;
+  position: absolute;
+  left: 372px;
+  top: 125px;
+  object-fit: cover;
+  aspect-ratio: 676/450;
+}
+.this-beautiful-brown-casket-mother-has-a-brown-color-with-a-bronze-and-a-lilac-toned-finish-the-interior-of-the-casket-is-fully-lined-with-lite-brown-bedding-this-funeral-casket-is-made-with-high-quality-durable-18-gauge-steel-it-included-a-soft-pillow-and-throw-features-an-adjustable-bed-for-both-head-and-feet-this-half-couch-casket-has-a-full-rubber-gasket-sealer-and-a-locking-mechanism-the-casket-fits-in-a-standard-burial-vault {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 276px;
+  top: 546px;
+  width: 868px;
+  height: 169px;
+}
+.casket-dimensions-exterior-81-l-x-28-w-x-23-h-interior-78-x-24-weight-200-pounds {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 276px;
+  top: 715px;
+}
+.casket-dimensions-exterior-81-l-x-28-w-x-23-h-interior-78-x-24-weight-200-pounds-span {
+  list-style-type: disc;
+  padding-left: 1em;
+}
+.order-now {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 840px;
+  top: 847px;
+  text-decoration: none;
+}
+
+.rectangle-2,
+.rectangle-2 * {
+  box-sizing: border-box;
+}
+.rectangle-2 {
+  height: 1024px;
+  position: relative;
+  object-fit: cover;
+}
+
+.desktop-13,
+.desktop-13 * {
+  box-sizing: border-box;
+}
+.desktop-13 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.rectangle4 {
+  width: 676px;
+  height: 450px;
+  position: absolute;
+  left: 382px;
+  top: 115px;
+  object-fit: cover;
+}
+.order-now {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 840px;
+  top: 847px;
+}
+.casket-dimensions-exterior-83-l-x-28-w-x-23-5-h-interior-79-x-24-weight-200-pounds {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 266px;
+  top: 725px;
+}
+.casket-dimensions-exterior-83-l-x-28-w-x-23-5-h-interior-79-x-24-weight-200-pounds-span {
+}
+.casket-dimensions-exterior-83-l-x-28-w-x-23-5-h-interior-79-x-24-weight-200-pounds-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+.this-casket-features-a-silver-finish-with-a-white-interior-this-beautiful-funeral-casket-is-made-with-durable-18-gauge-steel-a-soft-pillow-and-the-casket-overlay-are-included-knight-silver-casket-has-squared-corners-and-a-memory-tube-this-half-couch-casket-is-equipped-with-a-full-rubber-gasket-sealer-and-a-locking-mechanism-a-standard-sized-casket-that-fits-in-standard-burial-vaults {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 173px;
+  top: 546px;
+  width: 1057px;
+  height: 84px;
+}
+
+
+.desktop-15,
+.desktop-15 * {
+  box-sizing: border-box;
+}
+.desktop-15 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.rectangle44 {
+  width: 676px;
+  height: 450px;
+  position: absolute;
+  left: 382px;
+  top: 115px;
+  object-fit: cover;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+.are-you-sure-you-want-to-order {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 420px;
+  top: 734px;
+  width: 499px;
+}
+.funeral-casket-knight-blue-silver-casket-with-white-interior1 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 285px;
+  top: 509px;
+  width: 282px;
+  height: 85px;
+}
+.yes {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 1008px;
+  top: 856px;
+}
+._60-0001 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 285px;
+  top: 631px;
+}
+.desktop-14,
+.desktop-14 * {
+  box-sizing: border-box;
+}
+.desktop-14 {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-2 {
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.arrow-left {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1359px;
+  top: 77px;
+  overflow: visible;
+}
+.image-1 {
+  width: 676px;
+  height: 450px;
+  position: absolute;
+  left: 382px;
+  top: 115px;
+  object-fit: cover;
+  aspect-ratio: 676/450;
+}
+.are-you-sure-you-want-to-order {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 420px;
+  top: 734px;
+  width: 499px;
+}
+.yes {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  position: absolute;
+  left: 1040px;
+  top: 893px;
+}
+.mother-casket-brown-casket-with-lilac-tone-and-pink-interior1 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 382px;
+  top: 522px;
+  width: 288px;
+  height: 42px;
+}
+._56-0001 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 382px;
+  top: 631px;
+}
